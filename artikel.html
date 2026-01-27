@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artikel & Berita - Faroe Islands Explorer</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <meta
+      name="description"
+      content="Panduan wisata Faroe Islands: destinasi, rekomendasi tour, testimoni, dan kontak."
+    />
+
+    <style>
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+      }
+      .card-hover {
+        transition: all 0.3s ease;
+      }
+      .card-hover:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+      }
+    </style>
+  </head>
+
+  <body class="bg-slate-50 text-slate-800 font-sans">
+    <header class="sticky top-0 z-50 glass-effect border-b border-slate-200">
+      <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+        <a href="#home" class="flex items-center gap-3 group">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Flag_of_the_Faroe_Islands.svg/2560px-Flag_of_the_Faroe_Islands.svg.png"
+            alt="Faroe Flag"
+            class="w-10 h-7 rounded shadow-sm group-hover:scale-110 transition-transform"
+          />
+          <div>
+            <h1 class="text-lg font-bold tracking-tight text-slate-900">
+              FAROE <span class="text-sky-600">ISLANDS</span>
+            </h1>
+          </div>
+        </a>
+
+        <nav class="md:flex gap-8 items-center text-sm font-medium">
+          <a
+            href="#contact"
+            class="px-4 py-2 bg-sky-600 text-white rounded-full hover:bg-sky-700 transition-all shadow-md shadow-sky-200 hover:-translate-y-1 hover:scale-105"
+            >Hubungi Kami</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main class="pt-6 pb-8 bg-white">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex justify-end mb-8" data-aos="fade-right">
+          <a
+            href="index.html"
+            class="group flex items-center gap-2 text-slate-500 hover:text-sky-600 font-bold text-sm transition-all"
+          >
+            <div
+              class="w-8 h-8 rounded-full border border-slate-200 flex items-center justify-center group-hover:border-sky-600 group-hover:bg-sky-50 transition-all"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-4 w-4"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2.5"
+                  d="M15 19l-7-7 7-7"
+                />
+              </svg>
+            </div>
+            Kembali ke Beranda
+          </a>
+        </div>
+
+        <div class="text-center">
+          <span
+            class="text-sky-600 font-bold uppercase tracking-[0.3em] text-xs mb-4 block"
+            data-aos="fade-up"
+            >ARTIKEL BERITA</span
+          >
+
+          <h1
+            class="text-5xl font-black text-slate-900 mb-6 leading-tight"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            Wawasan & Cerita <br />
+            <span class="text-sky-600">Terbaru</span>
+          </h1>
+
+          <p
+            class="text-slate-500 max-w-2xl mx-auto text-lg"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            Temukan tips perjalanan mendalam, panduan fotografi, dan cerita
+            budaya langsung dari jantung Kepulauan Faroe.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <section id="news" class="py-10">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid gap-8 md:grid-cols-3">
+          <!-- Artikel 1 -->
+          <article
+            class="group cursor-pointer"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            onclick="
+              openArticle(
+                'Menangkap Keajaiban Cahaya Langit: Tips Fotografi Aurora di Faroe Islands',
+                'Audi Ikhsan',
+                '17 November 2025',
+                'img/artikel1.jpg',
+                'Aurora Borealis adalah keajaiban langit yang menjadikan Faroe Islands sebagai salah satu panggung alam terbaik untuk fotografi malam, berkat langit gelap, minim polusi cahaya, dan lanskap dramatisnya yang berpadu antara laut, tebing, dan pegunungan. Untuk mendapatkan hasil terbaik, gunakan kamera DSLR atau mirrorless dengan lensa wide aperture besar (f/1.8–f/2.8), tripod yang stabil, serta mode manual dengan ISO 800–3200 dan shutter speed 5–15 detik, sambil memastikan fokus pada infinity. Pilih lokasi terpencil yang jauh dari cahaya kota, perhatikan cuaca dan aktivitas aurora, serta manfaatkan elemen lanskap seperti gunung, mercusuar, dan pantai sebagai foreground agar foto terlihat lebih sinematik dan artistik. Lebih dari sekadar teknik, fotografi aurora di Faroe Islands adalah tentang kesabaran, keheningan malam, dan keberanian menunggu momen ketika langit menari dengan cahaya hijau, menciptakan pengalaman visual yang magis dan tak terlupakan.',
+              )
+            "
+          >
+            <div class="relative overflow-hidden rounded-2xl mb-4">
+              <img
+                src="img/artikel1.jpg"
+                alt="Tips Kamera"
+                class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"
+              />
+              <div class="absolute top-4 left-4">
+                <span
+                  class="bg-white/90 backdrop-blur-sm text-sky-600 text-[10px] font-bold px-3 py-1 rounded-full shadow-sm uppercase tracking-wider"
+                  >Tips Fotografi</span
+                >
+              </div>
+            </div>
+            <p class="text-sm text-slate-400 mb-2">
+              17 November 2025 • Audi Ikhsan
+            </p>
+            <h4
+              class="text-xl font-bold text-slate-900 group-hover:text-sky-600 transition-colors mb-3 leading-tight"
+            >
+              Menangkap Keajaiban Cahaya Langit: Tips Fotografi Aurora di Faroe
+              Islands
+            </h4>
+            <p class="text-slate-600 text-sm mb-4">
+              Aurora Borealis adalah keajaiban langit yang menjadikan Faroe
+              Islands sebagai salah satu...
+            </p>
+            <a
+              class="text-sky-600 font-bold text-sm inline-flex items-center gap-2 group-hover:gap-3 transition-all"
+            >
+              Baca Selengkapnya <span>→</span>
+            </a>
+          </article>
+
+          <!-- Artikel 2 -->
+          <article
+            class="group cursor-pointer"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            onclick="
+              openArticle(
+                'Kapan Waktu Terbaik Mengunjungi Faroe Islands?',
+                'AURORA',
+                '25 November 2025',
+                'img/artikel2.jpg',
+                'Faroe Islands adalah destinasi yang indah sepanjang tahun, namun setiap musim menghadirkan karakter dan pesonanya sendiri. Waktu terbaik untuk mengunjungi Faroe Islands secara umum adalah antara Mei hingga September, saat cuaca relatif lebih stabil, suhu lebih hangat, dan akses wisata lebih mudah. Pada periode ini, hari-hari terasa panjang, bahkan hampir tanpa malam saat musim panas, menciptakan suasana magis untuk menjelajah tebing, desa pesisir, dan jalur hiking. Musim semi dan panas adalah waktu ideal untuk fotografi lanskap, eksplorasi alam, serta mengunjungi pulau-pulau terpencil seperti Mykines dan Kalsoy. Sementara itu, September hingga Maret menjadi musim terbaik bagi pencinta aurora borealis, meski kondisi cuaca lebih ekstrem dan akses wisata lebih terbatas. Musim dingin menghadirkan suasana Faroe yang lebih sunyi, mistis, dan dramatis, cocok bagi wisatawan yang mencari ketenangan, refleksi, dan pengalaman alam yang lebih intim. Pada akhirnya, waktu terbaik mengunjungi Faroe Islands bergantung pada tujuan perjalanan—apakah untuk petualangan alam, fotografi, budaya lokal, atau pengalaman spiritual menyatu dengan lanskap Nordik yang liar dan memikat.',
+              )
+            "
+          >
+            <div class="relative overflow-hidden rounded-2xl mb-4">
+              <img
+                src="img/artikel2.jpg"
+                alt="Travel Guide"
+                class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"
+              />
+              <div class="absolute top-4 left-4">
+                <span
+                  class="bg-white/90 backdrop-blur-sm text-sky-600 text-[10px] font-bold px-3 py-1 rounded-full shadow-sm uppercase tracking-wider"
+                  >Travel Guide</span
+                >
+              </div>
+            </div>
+            <p class="text-sm text-slate-400 mb-2">25 November 2025 • AURORA</p>
+            <h4
+              class="text-xl font-bold text-slate-900 group-hover:text-sky-600 transition-colors mb-3 leading-tight"
+            >
+              Kapan Waktu Terbaik Mengunjungi Faroe Islands?
+            </h4>
+            <p class="text-slate-600 text-sm mb-4">
+              Pada akhirnya, waktu terbaik mengunjungi Faroe Islands bergantung
+              pada tujuan perjalanan, apakah untuk petualangan alam,....
+            </p>
+            <a
+              class="text-sky-600 font-bold text-sm inline-flex items-center gap-2 group-hover:gap-3 transition-all"
+            >
+              Baca Selengkapnya <span>→</span>
+            </a>
+          </article>
+
+          <!-- Artikel 3 -->
+          <article
+            class="group cursor-pointer"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            onclick="
+              openArticle(
+                'Rasa dari Utara: Menyelami Kuliner Autentik Faroe Islands',
+                'Tanboy Kun',
+                '01 Desember 2025',
+                'img/artikel3.jpeg',
+                'Kuliner Faroe Islands lahir dari alam yang keras, laut yang luas, dan tradisi hidup masyarakat pesisir yang telah bertahan selama berabad-abad. Masakan khas Faroese sangat bergantung pada hasil laut seperti ikan, domba, dan makanan yang diawetkan secara alami melalui angin dan udara dingin, menciptakan cita rasa unik yang tidak ditemukan di tempat lain. Hidangan seperti ræstur fiskur (ikan fermentasi), ræst kjøt (daging domba fermentasi), dan skerpikjøt menjadi simbol warisan kuliner lokal yang sarat nilai budaya dan sejarah. Di pesisir, olahan ikan segar, sup laut, dan hasil tangkapan harian menjadi sajian utama yang sederhana namun kaya rasa. Di era modern, Faroe Islands juga dikenal melalui restoran fine dining kelas dunia yang memadukan teknik kuliner Nordik kontemporer dengan bahan lokal alami, menciptakan pengalaman gastronomi yang elegan dan eksperimental. Kuliner Faroe bukan sekadar tentang rasa, tetapi tentang identitas, tradisi, dan hubungan manusia dengan alam—sebuah perjalanan rasa yang mencerminkan jiwa masyarakat Nordik yang tangguh, sederhana, dan autentik.',
+              )
+            "
+          >
+            <div class="relative overflow-hidden rounded-2xl mb-4">
+              <img
+                src="img/artikel3.jpeg"
+                alt="Kuliner"
+                class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"
+              />
+              <div class="absolute top-4 left-4">
+                <span
+                  class="bg-white/90 backdrop-blur-sm text-sky-600 text-[10px] font-bold px-3 py-1 rounded-full shadow-sm uppercase tracking-wider"
+                  >Kuliner</span
+                >
+              </div>
+            </div>
+            <p class="text-sm text-slate-400 mb-2">
+              25 November 2025 • Tanboy Kun
+            </p>
+            <h4
+              class="text-xl font-bold text-slate-900 group-hover:text-sky-600 transition-colors mb-3 leading-tight"
+            >
+              Rasa dari Utara: Menyelami Kuliner Autentik Faroe Islands
+            </h4>
+            <p class="text-slate-600 text-sm mb-4">
+              Kuliner Faroe Islands lahir dari alam yang keras, laut yang luas,
+              dan tradisi hidup masyarakat pesisir yang telah bertahan selama
+              berabad-abad....
+            </p>
+            <a
+              class="text-sky-600 font-bold text-sm inline-flex items-center gap-2 group-hover:gap-3 transition-all"
+            >
+              Baca Selengkapnya <span>→</span>
+            </a>
+          </article>
+
+          <!-- Artikel 4 -->
+          <article
+            class="group cursor-pointer"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            onclick="
+              openArticle(
+                'Tradisi Laut dan Identitas Bangsa: Budaya Perburuan Paus di Faroe Islands',
+                'James Bond',
+                '17 Juli 2025',
+                'img/paus.jpg',
+                'Perburuan paus di Faroe Islands, yang dikenal sebagai Grindadráp, merupakan tradisi budaya turun-temurun yang telah berlangsung lebih dari seribu tahun dan menjadi bagian dari identitas masyarakat Faroese. Tradisi ini melibatkan perburuan paus pilot (pilot whale) secara komunal, di mana warga desa bekerja sama menggiring kawanan paus ke teluk dangkal, lalu membaginya secara adil kepada masyarakat setempat tanpa unsur komersialisasi. Bagi penduduk lokal, Grindadráp bukan sekadar aktivitas berburu, melainkan simbol ketahanan hidup, solidaritas sosial, dan kemandirian pangan, yang lahir dari kondisi geografis Faroe Islands yang terpencil dan bergantung pada sumber daya alam. Daging dan lemak paus digunakan sebagai sumber protein tradisional yang telah menopang kehidupan masyarakat selama berabad-abad. Namun, di era modern, praktik ini juga menjadi isu global yang kontroversial, menuai kritik dari aktivis lingkungan dan organisasi internasional. Di tengah perdebatan tersebut, Grindadráp tetap dipandang oleh masyarakat Faroe sebagai warisan budaya dan ekspresi hubungan manusia dengan laut—sebuah tradisi yang mencerminkan benturan antara nilai lokal, modernitas, etika global, dan pelestarian budaya.',
+              )
+            "
+          >
+            <div class="relative overflow-hidden rounded-2xl mb-4">
+              <img
+                src="img/paus.jpg"
+                alt="Budaya"
+                class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"
+              />
+              <div class="absolute top-4 left-4">
+                <span
+                  class="bg-white/90 backdrop-blur-sm text-sky-600 text-[10px] font-bold px-3 py-1 rounded-full shadow-sm uppercase tracking-wider"
+                  >Budaya</span
+                >
+              </div>
+            </div>
+            <p class="text-sm text-slate-400 mb-2">17 Juli 2025 • James Bond</p>
+            <h4
+              class="text-xl font-bold text-slate-900 group-hover:text-sky-600 transition-colors mb-3 leading-tight"
+            >
+              Tradisi Laut dan Identitas Bangsa: Budaya Perburuan Paus di Faroe
+              Islands
+            </h4>
+            <p class="text-slate-600 text-sm mb-4">
+              Perburuan paus di Faroe Islands, yang dikenal sebagai Grindadráp,
+              merupakan tradisi budaya turun-temurun yang telah berlangsung
+              lebih dari seribu tahun....
+            </p>
+            <a
+              class="text-sky-600 font-bold text-sm inline-flex items-center gap-2 group-hover:gap-3 transition-all"
+            >
+              Baca Selengkapnya <span>→</span>
+            </a>
+          </article>
+
+          <!-- Artikel 5 -->
+          <article
+            class="group cursor-pointer"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            onclick="
+              openArticle(
+                'Faroe Islands: Negeri Kabut, Laut, dan Keajaiban Alam Nordik',
+                'James Bond',
+                '31 Januari 2026',
+                'img/artikel5.webp',
+                'Faroe Islands adalah gugusan pulau di tengah Samudra Atlantik Utara yang menawarkan keindahan alam liar, budaya Nordik yang kuat, dan suasana mistis yang sulit ditemukan di tempat lain. Dikelilingi tebing-tebing curam, laut biru gelap, air terjun yang jatuh langsung ke samudra, serta desa-desa kecil dengan rumah beratap rumput, Faroe Islands menghadirkan lanskap yang terasa seperti negeri dongeng yang hidup. Alamnya membentuk karakter masyarakatnya—tangguh, sederhana, dan sangat terhubung dengan laut. Tradisi lokal, musik, kuliner, dan gaya hidup Faroese tumbuh dari harmoni antara manusia dan alam yang keras namun indah. Di sisi lain, Faroe Islands juga memadukan kehidupan modern dengan warisan sejarah kuno, terlihat dari kota kecil seperti Tórshavn yang tetap menjaga identitas budaya sambil berkembang sebagai pusat kehidupan sosial dan ekonomi. Mengunjungi Faroe Islands bukan sekadar perjalanan wisata, melainkan pengalaman spiritual dan emosional—tentang kesunyian, kebebasan, dan rasa kagum terhadap alam yang masih murni, liar, dan autentik.',
+              )
+            "
+          >
+            <div class="relative overflow-hidden rounded-2xl mb-4">
+              <img
+                src="img/artikel5.webp"
+                alt="Nature"
+                class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"
+              />
+              <div class="absolute top-4 left-4">
+                <span
+                  class="bg-white/90 backdrop-blur-sm text-sky-600 text-[10px] font-bold px-3 py-1 rounded-full shadow-sm uppercase tracking-wider"
+                  >Budaya</span
+                >
+              </div>
+            </div>
+            <p class="text-sm text-slate-400 mb-2">
+              31 Januari 2026 • Lionel Messi
+            </p>
+            <h4
+              class="text-xl font-bold text-slate-900 group-hover:text-sky-600 transition-colors mb-3 leading-tight"
+            >
+              Faroe Islands: Negeri Kabut, Laut, dan Keajaiban Alam Nordik
+            </h4>
+            <p class="text-slate-600 text-sm mb-4">
+              Faroe Islands adalah gugusan pulau di tengah Samudra Atlantik
+              Utara yang menawarkan keindahan alam liar, budaya Nordik yang
+              kuat....
+            </p>
+            <a
+              class="text-sky-600 font-bold text-sm inline-flex items-center gap-2 group-hover:gap-3 transition-all"
+            >
+              Baca Selengkapnya <span>→</span>
+            </a>
+          </article>
+
+          <!-- Artikel 6 -->
+          <article
+            class="group cursor-pointer"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            onclick="
+              openArticle(
+                'Natal di Faroe Islands: Cahaya Hangat di Tengah Dingin Nordik',
+                'Isabel Myers',
+                '15 Desember 2025',
+                'img/artikel6.jpg',
+                'Natal di Faroe Islands adalah perayaan yang tenang, hangat, dan penuh makna, jauh dari hiruk-pikuk pesta modern, namun kaya akan nilai kebersamaan dan tradisi. Di tengah musim dingin Nordik yang gelap dan bersalju, desa-desa kecil Faroe berubah menjadi ruang penuh cahaya lilin, jendela bercahaya, dan rumah-rumah beratap rumput yang dihiasi dekorasi Natal sederhana. Perayaan Natal bagi masyarakat Faroese bukan sekadar momen religius, tetapi juga waktu untuk berkumpul bersama keluarga, memperkuat ikatan sosial, dan merayakan kehangatan di tengah alam yang keras. Gereja-gereja kecil di desa-desa pesisir menjadi pusat kegiatan ibadah, sementara lagu-lagu Natal tradisional Nordik mengalun dalam suasana yang sakral dan damai. Hidangan khas musim dingin seperti daging domba, ikan, dan makanan tradisional lokal disajikan sebagai simbol rasa syukur dan kebersamaan. Natal di Faroe Islands bukan tentang kemewahan, melainkan tentang kesederhanaan, keheningan, dan rasa hangat yang lahir dari hubungan manusia, tradisi, dan alam—sebuah perayaan yang terasa intim, spiritual, dan penuh ketulusan di ujung utara dunia.',
+              )
+            "
+          >
+            <div class="relative overflow-hidden rounded-2xl mb-4">
+              <img
+                src="img/artikel6.jpg"
+                alt="Budaya"
+                class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110"
+              />
+              <div class="absolute top-4 left-4">
+                <span
+                  class="bg-white/90 backdrop-blur-sm text-sky-600 text-[10px] font-bold px-3 py-1 rounded-full shadow-sm uppercase tracking-wider"
+                  >Sosial</span
+                >
+              </div>
+            </div>
+            <p class="text-sm text-slate-400 mb-2">
+              15 Desember 2025 • Isabel Myers
+            </p>
+            <h4
+              class="text-xl font-bold text-slate-900 group-hover:text-sky-600 transition-colors mb-3 leading-tight"
+            >
+              atal di Faroe Islands: Cahaya Hangat di Tengah Dingin Nordik'
+            </h4>
+            <p class="text-slate-600 text-sm mb-4">
+              Natal di Faroe Islands adalah perayaan yang tenang, hangat, dan
+              penuh makna, jauh dari hiruk-pikuk pesta modern, namun kaya akan
+              nilai....
+            </p>
+            <a
+              class="text-sky-600 font-bold text-sm inline-flex items-center gap-2 group-hover:gap-3 transition-all"
+            >
+              Baca Selengkapnya <span>→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODAL ARTIKEL 1 -->
+    <div
+      id="articleModal"
+      class="fixed inset-0 z-[100] flex items-center justify-center p-4 hidden opacity-0 transition-all duration-300"
+    >
+      <div
+        class="absolute inset-0 bg-slate-900/60 backdrop-blur-sm"
+        onclick="closeArticle()"
+      ></div>
+
+      <div
+        class="relative bg-white w-full max-w-3xl h-[90vh] md:h-[85vh] rounded-[2rem] shadow-2xl overflow-hidden transform scale-95 transition-all duration-300 flex flex-col"
+        id="articleContent"
+      >
+        <div class="absolute top-5 right-5 z-30">
+          <button
+            onclick="closeArticle()"
+            class="p-2 bg-black/20 hover:bg-black/40 backdrop-blur-md text-white rounded-full transition-all border border-white/20"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2.5"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div class="flex-1 overflow-y-auto custom-scrollbar">
+          <div class="relative w-full h-[300px] md:h-[400px]">
+            <img
+              id="modalImage"
+              src=""
+              alt="Artikel"
+              class="w-full h-full object-cover"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-white via-transparent to-transparent"
+            ></div>
+          </div>
+
+          <div class="px-6 md:px-12 pb-12 -mt-10 relative z-10">
+            <div class="mb-4">
+              <span
+                id="modalDate"
+                class="text-sky-600 font-bold text-xs uppercase tracking-[0.2em] bg-sky-50 px-3 py-1 rounded-lg"
+              ></span>
+            </div>
+
+            <h2
+              id="modalTitle"
+              class="text-3xl md:text-5xl font-black text-slate-900 leading-[1.1] mb-8"
+            ></h2>
+
+            <div
+              class="flex items-center gap-4 mb-10 pb-8 border-b border-slate-100"
+            >
+              <div
+                class="w-12 h-12 bg-slate-900 rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg"
+              >
+                <span id="authorInitial"></span>
+              </div>
+              <div>
+                <p
+                  class="text-slate-400 text-[10px] uppercase font-bold tracking-widest leading-none mb-1"
+                >
+                  Diterbitkan Oleh
+                </p>
+                <p
+                  id="modalAuthor"
+                  class="text-slate-900 font-bold text-lg leading-none"
+                ></p>
+              </div>
+            </div>
+
+            <div id="modalBody" class="prose prose-slate max-w-none">
+              <p class="text-slate-600 leading-[1.8] text-lg md:text-xl"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 bg-white border-t border-slate-50 flex justify-center">
+          <button
+            onclick="closeArticle()"
+            class="w-full md:w-auto px-12 py-4 bg-slate-900 text-white rounded-2xl font-bold hover:bg-sky-600 transition-all shadow-xl shadow-slate-200"
+          >
+            Selesai Membaca
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <style>
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: #f8fafc;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 10px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+      }
+
+      #modalBody p {
+        margin-bottom: 1.5rem;
+        color: #475569;
+        line-height: 1.8;
+      }
+    </style>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-white pt-20">
+      <div class="max-w-6xl mx-auto px-6 pb-12 grid md:grid-cols-2 gap-20">
+        <div data-aos="fade-up">
+          <h4 class="text-4xl font-bold mb-6 text-slate-900">
+            Siap untuk <br /><span class="text-sky-600">Berpetualang?</span>
+          </h4>
+          <p class="text-slate-600 mb-8">
+            Tanyakan apa pun kepada kami. Kami akan membantu merencanakan
+            perjalanan impian Anda ke Faroe Islands.
+          </p>
+
+          <div class="space-y-6">
+            <div class="space-y-4">
+              <!-- Email -->
+              <a
+                class="flex items-center gap-4 text-slate-700 group hover:text-sky-600 transition-colors cursor-pointer"
+              >
+                <div
+                  class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center group-hover:bg-sky-50 transition-colors"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                    />
+                  </svg>
+                </div>
+                <p class="font-medium">audiikhsan10@gmail.com</p>
+              </a>
+
+              <!-- No Telepon -->
+              <a
+                class="flex items-center gap-4 text-slate-700 group hover:text-green-600 transition-colors cursor-pointer"
+              >
+                <div
+                  class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center group-hover:bg-green-50 transition-colors"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                    />
+                  </svg>
+                </div>
+                <p class="font-medium">+62 821-8131-4702</p>
+              </a>
+            </div>
+
+            <hr class="border-slate-100 w-1/2" />
+
+            <!-- WhatsApp -->
+            <div class="grid grid-cols-2 gap-4">
+              <a
+                href="https://wa.me/6282181314702"
+                target="_blank"
+                class="flex items-center gap-3 p-3 rounded-2xl border border-slate-100 hover:border-green-200 hover:bg-green-50 transition-all group"
+              >
+                <div class="text-green-600">
+                  <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                    <path
+                      d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"
+                    />
+                  </svg>
+                </div>
+                <span class="text-sm font-bold text-slate-700">WhatsApp</span>
+              </a>
+
+              <a
+                href="https://instagram.com/audi_ikhsan"
+                target="_blank"
+                class="flex items-center gap-3 p-3 rounded-2xl border border-slate-100 hover:border-pink-200 hover:bg-pink-50 transition-all group"
+              >
+                <div class="text-pink-600">
+                  <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                    <path
+                      d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                    />
+                  </svg>
+                </div>
+                <span class="text-sm font-bold text-slate-700">Instagram</span>
+              </a>
+
+              <!-- Linkedin -->
+              <a
+                href="https://linkedin.com/in/audiikhsan10"
+                target="_blank"
+                class="flex items-center gap-3 p-3 rounded-2xl border border-slate-100 hover:border-blue-200 hover:bg-blue-50 transition-all group"
+              >
+                <div class="text-blue-700">
+                  <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                    <path
+                      d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"
+                    />
+                  </svg>
+                </div>
+                <span class="text-sm font-bold text-slate-700">LinkedIn</span>
+              </a>
+
+              <!-- Github -->
+              <a
+                href="https://github.com/ai-tj"
+                target="_blank"
+                class="flex items-center gap-3 p-3 rounded-2xl border border-slate-100 hover:border-slate-300 hover:bg-slate-50 transition-all group"
+              >
+                <div class="text-slate-900">
+                  <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                    <path
+                      d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.041-1.416-4.041-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                    />
+                  </svg>
+                </div>
+                <span class="text-sm font-bold text-slate-700">Github</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div
+          class="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm"
+          data-aos="fade-left"
+        >
+          <form class="space-y-4">
+            <input
+              type="text"
+              placeholder="Nama Lengkap"
+              class="w-full p-4 rounded-xl border border-slate-200 focus:ring-2 focus:ring-sky-500 focus:outline-none bg-white transition-all"
+            />
+            <input
+              type="email"
+              placeholder="Email"
+              class="w-full p-4 rounded-xl border border-slate-200 focus:ring-2 focus:ring-sky-500 focus:outline-none bg-white transition-all"
+            />
+            <textarea
+              placeholder="Pesan Anda"
+              rows="4"
+              class="w-full p-4 rounded-xl border border-slate-200 focus:ring-2 focus:ring-sky-500 focus:outline-none bg-white transition-all"
+            ></textarea>
+            <button
+              class="w-full py-4 bg-sky-600 text-white rounded-xl font-bold hover:bg-sky-700 shadow-lg shadow-sky-200 transition-all"
+            >
+              Kirim Pesan
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div
+        class="border-t border-slate-100 py-8 text-center text-sm text-slate-400"
+      >
+        <p>© 2025 Audi Ikhsan. Faroe Island : Where Fairy Tales Live</p>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 1000, once: true });
+    </script>
+
+    <script>
+      function openArticle(title, author, date, imageUrl, content) {
+        const modal = document.getElementById("articleModal");
+        const modalContent = document.getElementById("articleContent");
+
+        document.getElementById("modalTitle").innerText = title;
+        document.getElementById("modalAuthor").innerText = author;
+        document.getElementById("modalDate").innerText = date;
+        document.getElementById("modalImage").src = imageUrl; // Menambahkan gambar
+        document.getElementById("modalBody").innerText = content;
+        document.getElementById("authorInitial").innerText = author.charAt(0);
+
+        modal.classList.remove("hidden");
+        setTimeout(() => {
+          modal.classList.add("opacity-100");
+          modalContent.classList.remove("scale-90");
+          modalContent.classList.add("scale-100");
+        }, 10);
+
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeArticle() {
+        const modal = document.getElementById("articleModal");
+        const modalContent = document.getElementById("articleContent");
+
+        modal.classList.remove("opacity-100");
+        modalContent.classList.add("scale-90");
+
+        setTimeout(() => {
+          modal.classList.add("hidden");
+          document.body.style.overflow = "auto";
+        }, 300);
+      }
+
+      document.addEventListener("keydown", function (event) {
+        if (
+          event.key === "Escape" &&
+          !document.getElementById("articleModal").classList.contains("hidden")
+        ) {
+          closeArticle();
+        }
+      });
+    </script>
+  </body>
+</html>
